@@ -4,7 +4,7 @@ Follow this guide to generate an API Token for use with action.
 
 1. Log in to Cloudflare and go to **My Profile** -> **API Tokens** **Generate Custom Token**
 2. The permissions for the token need to be set to **Zone** -> **Cache Purge** -> **Purge**
-<Insert image here>
+![Cloudflare API Token permissons](https://raw.githubusercontent.com/Cyb3r-Jak3/Clear-Cloudflare-Cache/main/.github/imgs/Cloudflare_API_Token.png)
 3. Once the token has been created, copy it into a secret on Github and you will be able to use it.
 
 Example workflow:
